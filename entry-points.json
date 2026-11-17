@@ -1,0 +1,29 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "c1410e37-0d19-4467-9a77-87c1df6dd5a3",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_CustomerName": {
+            "type": "string",
+            "x-default-expression": "\"Ardenfield Insurance\"",
+            "default": "Ardenfield Insurance"
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "out_Summary": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

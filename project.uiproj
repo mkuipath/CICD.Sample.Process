@@ -1,0 +1,6 @@
+{
+  "Name": "CICD.Sample.Process",
+  "ProjectType": "Process",
+  "Description": "Cross-platform sample process used to demonstrate the CI/CD pipelines: reads input, logs a summary, returns a result",
+  "MainFile": "Main.xaml"
+}
