@@ -54,7 +54,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </Assign>
-    <ui:LogMessage DisplayName="Log - start" sap:VirtualizedContainerService.HintSize="680,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;CICD.Sample.Process started at &quot; + startedAt + &quot; for customer &quot; + in_CustomerName]">
+    <ui:LogMessage DisplayName="Log start" sap:VirtualizedContainerService.HintSize="680,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;CICD.Sample.Process started at &quot; + startedAt + &quot; for customer &quot; + in_CustomerName]">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
